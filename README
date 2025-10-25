@@ -1,0 +1,21 @@
+Álbum Panini Digital - Mundial 2026
+Un sistema backend para gestionar el álbum digital de figuritas del Mundial de Fútbol 2026. Colecciona equipos, jugadores y completa tu álbum virtual.
+
+Características
+Gestión de Equipos: Lista todas las selecciones del mundial
+
+Jugadores Detallados: Estadísticas completas de cada futbolista
+
+Confederaciones: Organización por regiones (UEFA, CONMEBOL, etc.)
+
+API RESTful: Endpoints bien documentados
+
+Fácil de usar: Interfaz simple y intuitiva
+
+Requisitos
+Node.js (versión 14 o superior)
+SW
+npm o yarn
+
+Instalación
+Clonar o descargar el proyecto
